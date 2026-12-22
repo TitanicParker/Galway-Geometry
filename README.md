@@ -1,5 +1,7 @@
 # Galway Geometry
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 Geometry made visible.
 
 Galway Geometry is an all-HTML visual geometry project centred on lawful construction, geometric aesthetics, and the emergence of a field from simple relations.
